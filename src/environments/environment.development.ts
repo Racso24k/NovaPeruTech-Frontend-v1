@@ -1,8 +1,10 @@
 export const environment = {
-  production: false,
-  platformProviderApiBaseUrl: 'http://localhost:3000/api/v1',
+  production: true,
+  platformProviderApiBaseUrl: 'https://my-fake-api-open.vercel.app',
   platformProviderSignInEndpointPath:'/users',
   platformProviderSignUpEndpointPath:'/users',
   platformProviderRegisterNursingHomeEndPoint:'/nursingHome',
-  platformProviderResidentPath:'/residents'
+  platformProviderResidentPath:'/residents',
+  platformProviderEmployeeEndPoint:'/employee',
+  platformProviderMedicationEndPoint:'/medications',
 };
