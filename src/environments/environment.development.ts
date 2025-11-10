@@ -3,11 +3,15 @@ export const environment = {
   platformProviderApiBaseUrl: 'http://localhost:3000/api/v1',
   platformProviderSignInEndpointPath:'/users',
   platformProviderSignUpEndpointPath:'/users',
-  platformProviderRegisterNursingHomeEndPoint:'/nursingHome',
-  platformProviderResidentPath:'/residents',
+
+  // Nursing Bounded Context
+  platformProviderNursingHomesEndpointPath:'/nursing-homes',
+  platformProviderResidentsEndpointPath:'/residents',
+  platformProviderRoomsEndpointPath: '/rooms',
+
+  // Profiles Bounded Context
+  platformProviderPersonProfilesEndpointPath: '/person-profiles',
+
   platformProviderEmployeeEndPoint:'/employee',
-  platformProviderMedicationEndPoint:'/medications',
-  platformProviderRoomsEndpointPath: '/rooms'
-
-
+  platformProviderMedicationEndPoint:'/medications'
 };
